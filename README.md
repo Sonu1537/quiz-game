@@ -1,2 +1,25 @@
-# quiz-game
-Interactive Quiz Game built with HTML, CSS and JavaScript
+# Quiz Game
+
+An interactive quiz application built using HTML, CSS, and JavaScript.
+
+## Features
+
+- Multiple-choice questions
+- Score tracking
+- Instant feedback
+- Responsive design
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## How to Run
+
+1. Clone the repository
+2. Open index.html in your browser
+
+## Author
+
+Sonu Sah
