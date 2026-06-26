@@ -23,3 +23,4 @@ An interactive quiz application built using HTML, CSS, and JavaScript.
 ## Author
 
 Sonu Sah
+LIVE DEMO:https://sonu1537.github.io/quiz-game/
